@@ -108,7 +108,17 @@ namespace Assignment_2_C__Basics
 
 
 
+            #region Q7
 
+            //Q07.Given string pagesText = "464";, convert it into an int using the Convert class.
+
+
+            //string pagesText = "464";
+
+            //int pages = Convert.ToInt32(pagesText);
+
+            //Console.WriteLine(pages);
+            #endregion
 
 
 
