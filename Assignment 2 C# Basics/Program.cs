@@ -62,23 +62,37 @@ namespace Assignment_2_C__Basics
             #endregion
 
             #region Q4
-            int x = 10;
-            int y = 0;
+            //int x = 10;
+            //int y = 0;
 
-            try
-            {
-                Console.WriteLine( x/ y);
-            }
-            catch
-            {
-                Console.WriteLine("Cannot divide by zero");
-            }
-            finally
-            {
-                Console.WriteLine("Done");
-            }
+            //try
+            //{
+            //    Console.WriteLine(x / y);
+            //}
+            //catch
+            //{
+            //    Console.WriteLine("Cannot divide by zero");
+            //}
+            //finally
+            //{
+            //    Console.WriteLine("Done");
+            //}
 
 
+
+            #endregion
+
+            #region Q5
+
+            //Q05.  Declare an int pages = 300; then store it in a double variable without using a cast.
+            
+
+
+            //int pages = 300;
+
+            //double totalPages = pages;
+
+            //Console.WriteLine(totalPages);
 
             #endregion
 
