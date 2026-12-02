@@ -85,7 +85,7 @@ namespace Assignment_2_C__Basics
             #region Q5
 
             //Q05.  Declare an int pages = 300; then store it in a double variable without using a cast.
-            
+
 
 
             //int pages = 300;
@@ -96,7 +96,15 @@ namespace Assignment_2_C__Basics
 
             #endregion
 
+            #region Q6
+            //Q06.Declare a double price = 49.99; then convert it into an int using a cast.
 
+            //double price = 49.99;
+
+            //int newPrice = Convert.ToInt32(price);
+
+            //Console.WriteLine(newPrice);
+            #endregion
 
 
 
