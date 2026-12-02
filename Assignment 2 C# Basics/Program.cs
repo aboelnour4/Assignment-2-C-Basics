@@ -57,7 +57,28 @@ namespace Assignment_2_C__Basics
 
             // Compile - Time Error
 
-            int pages = 464;
+            // int pages = 464;
+
+            #endregion
+
+            #region Q4
+            int x = 10;
+            int y = 0;
+
+            try
+            {
+                Console.WriteLine( x/ y);
+            }
+            catch
+            {
+                Console.WriteLine("Cannot divide by zero");
+            }
+            finally
+            {
+                Console.WriteLine("Done");
+            }
+
+
 
             #endregion
 
