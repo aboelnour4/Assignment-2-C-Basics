@@ -107,8 +107,6 @@ namespace Assignment_2_C__Basics
             //Console.WriteLine(newPrice);
             #endregion
 
-
-
             #region Q7
 
             //Q07.Given string pagesText = "464";, convert it into an int using the Convert class.
