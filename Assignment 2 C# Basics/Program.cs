@@ -142,6 +142,7 @@ namespace Assignment_2_C__Basics
             //{
             //    Console.WriteLine("Invalid number");
             //}
+            #endregion
 
             #region Q9
 
@@ -159,8 +160,17 @@ namespace Assignment_2_C__Basics
 
             #endregion
 
+            #region Q10
 
 
+            int copies = 100;
+
+            object obj = copies;
+
+            int newCopies = (int)obj;
+
+            Console.WriteLine(copies);
+            Console.WriteLine(newCopies);
 
 
 
