@@ -1,5 +1,8 @@
 ﻿using System.Drawing;
 using System.Dynamic;
+using System.Numerics;
+using System.Timers;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Assignment_2_C__Basics
 {
@@ -47,6 +50,40 @@ namespace Assignment_2_C__Basics
 
 
             #endregion
+
+            #region Q3
+            //Q03.Look at the line below.Is it a compile - time error, a runtime error, or a logical error? Fix it.
+            //int pages = "464";
+
+            // Compile - Time Error
+
+            int pages = 464;
+
+            #endregion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         }
 
 
