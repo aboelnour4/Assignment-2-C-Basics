@@ -143,6 +143,22 @@ namespace Assignment_2_C__Basics
             //    Console.WriteLine("Invalid number");
             //}
 
+            #region Q9
+
+            //Given int pages = 464;, convert it into a string using ToString() and print its type using GetType()
+            //to prove it's now a string.
+
+            //int pages = 464;
+
+            //string pagesText = pages.ToString();
+
+            //Console.WriteLine(pagesText);
+            //Console.WriteLine(pagesText.GetType());
+
+
+
+            #endregion
+
 
 
 
